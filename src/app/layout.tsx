@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Providers from "./providers";
+import { seed } from "@/lib/seed";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -14,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Gaming Zone",
-  description: "A Complete Gaming Zone Management Software",
+  title: seed.settings.businessName,
+  description: "A Complete Sports Arena Management Software",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
